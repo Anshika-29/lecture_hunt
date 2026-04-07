@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture Hunt for Engineers</title>
+    <link rel="stylesheet" href="style.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <section id="header-menu">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-12 px-0">
+                    <div class="top-bar">
+      <img src="./image/logo.png" height="70px" class="logo">
+      <h2 class="title">Lecture Hunt For Engineers</h2>
+      <ul class="d-flex align-items-center gap-3 list-unstyled">
+        <li><a href="#">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li class="d-flex flex-column flex-md-row gap-2">
+            <select id="branch" class="form-select mt-2">
+                <option value="">Select Branch</option>
+                <option value="ComputerScienceEngineering">ComputerScienceEngineering </option>
+                <option value="ArtificialEngineering">Artificial Intelligence </option>
+                <option value="InformationTechnology">Information Technology </option>
+                <option value="ElectronicandCommunicationEngineering">Electronic and Communication Engineering </option>
+                <option value="ChemicalEngineering">Chemical Engineering </option>
+                <option value="MechanicalEngineering">Mechanical Engineering </option>
+                <option value="CivilEngineering">Civil Engineering</option>
+            </select>
+            <select id="year" class="form-select mt-2">
+              <option value="">Select Year</option>
+              <option value="1">1st</option>
+              <option value="2">2nd</option>
+              <option value="3">3rd</option>
+              <option value="4">4th</option>
+            </select>
+            <button type="button"  id="gobtn" class="btn btn-primary mt-2 w-100">View all lectures</button>
+        </li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="about" class="pt-0 pb-0 ">
+  <div class="container-fluid px-0">
+    <div class="row">
+      <div class="col-md-6 bg-light p-5">
+        <h2 class="mb-4">About Lecture Hunt</h2>
+        <p>
+          Lecture Hunt for Engineers is a platform designed to help B.Tech students
+          find the best lectures without wasting time searching across multiple platforms.
+        </p>
+        <p>
+          We provide curated lecture recommendations based on quality, views, and
+          student needs for all branches including CSE, Mechanical, Civil, Electrical, and more.
+        </p>
+        <p>
+          Our mission is simple: <strong>Learn smarter, not harder.</strong>
+        </p>
+    <button class="btn btn-primary mt-3">Explore Lectures</button>
+      </div>
+      <div class="col-md-6 text-center">
+        <img  src="./image/studying.png" class="img-fluid rounded" alt="About Image">
+      </div>
+  </div>
+  </div>
+</section>
+<section id="card" class="py-5">
+  <div class="container-fluid">
+    <h2 class="text-center mb-5">Top Lectures</h2>
+    <div class="row mb-4">
+      <div class="col-md-4">
+      <div class="ratio ratio-16x9 ">
+          <iframe src="https://www.youtube.com/embed/bN6DE-4uFNo?si=sdK44BMqROsNL5tG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="ratio ratio-16x9">
+          <iframe  src="https://www.youtube.com/embed/irqbmMNs2Bo?si=sgDotM_4rhEEYQ0b" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="ratio ratio-16x9">
+        <iframe  src="https://www.youtube.com/embed/T7AxM7Vqvaw?si=8OfE8myxHROvxi0U" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        </div>
+      </div>
+        <div class="row justify-content-center">
+          <div class="col-md-4">
+        <div class="ratio ratio-16x9 ">
+        <iframe  src="https://www.youtube.com/embed/bSrm9RXwBaI?si=8c76D-UTTMXwxnpk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="ratio ratio-16x9">
+        <iframe  src="https://www.youtube.com/embed/M0mx8S05v60?si=Cga4IWAc0nxxs98A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+    </div>
+  </div>
+  </div>
+</section>
+<section id="contact" class="py-5 ">
+  <div class="container-fluid">
+    <h2 class="text-center mb-5">Contact Us </h2>
+    <div class="row align-items-center">
+      <div class="col-md-4 text-center">
+        <img src="./image/contact.jpg" class="img-fluid mb-3">
+        <h3>Contact us</h3>
+        <p>We are here to help you learn better</p>
+      </div>
+      <div class="col-md-4">
+        <form action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="17e9e16d-30a7-4ebe-aca0-df3b3eeb24c4">
+          <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input type="text" name="name" class="form-control" placeholder="Enter your name: ">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">E-mail</label>
+            <input type="email" class="form-control" placeholder="Enter your email: ">
+          </div>
+          <div class="mb-3">
+            <label class="form-label"> Message</label>
+            <textarea class="form-control" rows="4" placeholder="Enter your message"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+      </div>
+      <div class="col-md-4">
+        <h3>Get in touch with us</h3>
+        <p>Email: Lecturehunt313@gmail.com</p>
+        <p>Contact us: 8318929269</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="footer" class="py-5">
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-md-4">
+      <div class="text-center mt-4">
+           <p>© 2026 Lecture Hunt | All Rights Reserved</p>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+<script>
+  const branch=document.getElementById("branch");
+  const year=document.getElementById("year");
+  const gobtn=document.getElementById("gobtn");
+  gobtn.addEventListener("click",function(){
+    const bran=branch.value;
+    const yr=year.value;
+    if(bran&&yr){
+      window.location.href=`lectures.html?bran=${bran}&yr=${yr}`;
+    }
+    else{
+      alert("select branch and year");
+    }
+  });
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
